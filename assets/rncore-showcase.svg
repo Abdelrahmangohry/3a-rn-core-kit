@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" fill="none">
+  <defs>
+    <linearGradient id="cbg" x1="0" y1="0" x2="1200" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="100%" stop-color="#0E1529"/>
+    </linearGradient>
+    <radialGradient id="cglow" cx="0.5" cy="0.35" r="0.55">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cgrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+    <filter id="cshadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="720" fill="url(#cbg)"/>
+  <rect width="1200" height="720" fill="url(#cglow)"/>
+
+  <!-- Header -->
+  <rect x="48" y="34" width="262" height="34" rx="17" fill="#111A30" stroke="#334155"/>
+  <circle cx="68" cy="51" r="5" fill="#A5B4FC"/>
+  <text x="84" y="56" fill="#E2E8F0" font-family="Inter, Segoe UI, sans-serif" font-size="13" font-weight="700">3A RN CORE • OPEN SOURCE KIT</text>
+  <text x="1152" y="56" text-anchor="end" fill="#94A3B8" font-family="Consolas, monospace" font-size="13">STYLESHEET TOKENS • REDUX • RTL</text>
+
+  <!-- BENTO CARD 1: DARK vs LIGHT THEME COMPARISON (LEFT TOP) -->
+  <g transform="translate(48, 96)" filter="url(#cshadow)">
+    <rect width="536" height="314" rx="24" fill="#11192C" stroke="#26334D"/>
+    <text x="26" y="38" fill="#F8FAFC" font-family="Inter, Segoe UI, sans-serif" font-size="16" font-weight="800">Pure StyleSheet Dark &amp; Light Engine</text>
+    <text x="26" y="58" fill="#94A3B8" font-family="Inter, Segoe UI, sans-serif" font-size="12">Zero runtime overhead • Instant theme switching via Redux</text>
+
+    <!-- Dark Preview Card -->
+    <rect x="26" y="80" width="232" height="208" rx="18" fill="#070B14" stroke="#334155"/>
+    <text x="42" y="106" fill="#818CF8" font-family="Consolas, monospace" font-size="11" font-weight="700">theme: "dark"</text>
+    <rect x="42" y="120" width="200" height="48" rx="12" fill="#151F36"/>
+    <circle cx="64" cy="144" r="12" fill="url(#cgrad)"/>
+    <rect x="86" y="134" width="90" height="8" rx="4" fill="#F8FAFC"/>
+    <rect x="86" y="148" width="60" height="6" rx="3" fill="#64748B"/>
+    <rect x="42" y="180" width="200" height="38" rx="10" fill="url(#cgrad)"/>
+    <text x="142" y="203" text-anchor="middle" fill="#FFFFFF" font-family="Inter, Segoe UI, sans-serif" font-size="12" font-weight="700">Primary Action</text>
+    <rect x="42" y="230" width="94" height="38" rx="10" fill="#151F36" stroke="#334155"/>
+    <text x="89" y="253" text-anchor="middle" fill="#E2E8F0" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="600">Secondary</text>
+    <rect x="148" y="230" width="94" height="38" rx="10" fill="#10B981" fill-opacity="0.16"/>
+    <text x="195" y="253" text-anchor="middle" fill="#34D399" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="700">✓ Active</text>
+
+    <!-- Light Preview Card -->
+    <rect x="278" y="80" width="232" height="208" rx="18" fill="#F8FAFC" stroke="#CBD5E1"/>
+    <text x="294" y="106" fill="#4F46E5" font-family="Consolas, monospace" font-size="11" font-weight="700">theme: "light"</text>
+    <rect x="294" y="120" width="200" height="48" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <circle cx="316" cy="144" r="12" fill="url(#cgrad)"/>
+    <rect x="338" y="134" width="90" height="8" rx="4" fill="#0F172A"/>
+    <rect x="338" y="148" width="60" height="6" rx="3" fill="#94A3B8"/>
+    <rect x="294" y="180" width="200" height="38" rx="10" fill="#4F46E5"/>
+    <text x="394" y="203" text-anchor="middle" fill="#FFFFFF" font-family="Inter, Segoe UI, sans-serif" font-size="12" font-weight="700">Primary Action</text>
+    <rect x="294" y="230" width="94" height="38" rx="10" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="341" y="253" text-anchor="middle" fill="#0F172A" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="600">Secondary</text>
+    <rect x="400" y="230" width="94" height="38" rx="10" fill="#D1FAE5"/>
+    <text x="447" y="253" text-anchor="middle" fill="#047857" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="700">✓ Active</text>
+  </g>
+
+  <!-- BENTO CARD 2: ARABIC RTL & ENGLISH LTR (RIGHT TOP) -->
+  <g transform="translate(612, 96)" filter="url(#cshadow)">
+    <rect width="540" height="314" rx="24" fill="#11192C" stroke="#26334D"/>
+    <text x="26" y="38" fill="#F8FAFC" font-family="Inter, Segoe UI, sans-serif" font-size="16" font-weight="800">First-Class Arabic (RTL) &amp; English (LTR)</text>
+    <text x="26" y="58" fill="#94A3B8" font-family="Inter, Segoe UI, sans-serif" font-size="12">Mirrored layouts, icons, and typed i18n dictionary out of the box</text>
+
+    <!-- EN Card -->
+    <rect x="26" y="82" width="488" height="94" rx="16" fill="#0B1120" stroke="#26334D"/>
+    <rect x="42" y="98" width="48" height="22" rx="11" fill="#6366F1" fill-opacity="0.22"/>
+    <text x="66" y="113" text-anchor="middle" fill="#A5B4FC" font-family="Consolas, monospace" font-size="10" font-weight="700">LTR</text>
+    <text x="104" y="114" fill="#F8FAFC" font-family="Inter, Segoe UI, sans-serif" font-size="14" font-weight="700">Welcome to 3A Digital</text>
+    <text x="104" y="136" fill="#94A3B8" font-family="Inter, Segoe UI, sans-serif" font-size="12">Ship React Native CLI apps faster with Redux Toolkit.</text>
+    <rect x="436" y="114" width="60" height="30" rx="10" fill="url(#cgrad)"/>
+    <text x="466" y="133" text-anchor="middle" fill="#FFFFFF" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="700">Start →</text>
+
+    <!-- AR RTL Card -->
+    <rect x="26" y="192" width="488" height="96" rx="16" fill="#0B1120" stroke="#22D3EE" stroke-opacity="0.4"/>
+    <rect x="450" y="208" width="48" height="22" rx="11" fill="#22D3EE" fill-opacity="0.18"/>
+    <text x="474" y="223" text-anchor="middle" fill="#22D3EE" font-family="Consolas, monospace" font-size="10" font-weight="700">RTL</text>
+    <text x="436" y="224" text-anchor="end" fill="#F8FAFC" font-family="Cairo, Segoe UI, Tahoma, sans-serif" font-size="15" font-weight="700">أهلاً بك في 3A Digital</text>
+    <text x="436" y="248" text-anchor="end" fill="#94A3B8" font-family="Cairo, Segoe UI, Tahoma, sans-serif" font-size="12">أطلق تطبيقات React Native CLI بسرعة مع دعم عربي كامل.</text>
+    <rect x="42" y="226" width="76" height="30" rx="10" fill="url(#cgrad)"/>
+    <text x="80" y="245" text-anchor="middle" fill="#FFFFFF" font-family="Cairo, Segoe UI, Tahoma, sans-serif" font-size="12" font-weight="700">← ابدأ الآن</text>
+  </g>
+
+  <!-- BENTO CARD 3: DESIGN TOKENS & COMPONENTS (BOTTOM FULL WIDTH) -->
+  <g transform="translate(48, 434)" filter="url(#cshadow)">
+    <rect width="1104" height="240" rx="24" fill="#11192C" stroke="#26334D"/>
+    <text x="28" y="38" fill="#F8FAFC" font-family="Inter, Segoe UI, sans-serif" font-size="16" font-weight="800">Production Components, Redux Architecture &amp; Color Tokens</text>
+
+    <!-- Swatches -->
+    <g transform="translate(28, 62)">
+      <text x="0" y="12" fill="#94A3B8" font-family="Consolas, monospace" font-size="11">tokens.colors</text>
+      <rect y="24" width="54" height="54" rx="12" fill="#6366F1"/>
+      <rect x="66" y="24" width="54" height="54" rx="12" fill="#22D3EE"/>
+      <rect x="132" y="24" width="54" height="54" rx="12" fill="#10B981"/>
+      <rect x="198" y="24" width="54" height="54" rx="12" fill="#F43F5E"/>
+      <rect x="264" y="24" width="54" height="54" rx="12" fill="#151F36" stroke="#334155"/>
+      <text x="27" y="96" text-anchor="middle" fill="#94A3B8" font-family="Consolas, monospace" font-size="10">primary</text>
+      <text x="93" y="96" text-anchor="middle" fill="#94A3B8" font-family="Consolas, monospace" font-size="10">accent</text>
+      <text x="159" y="96" text-anchor="middle" fill="#94A3B8" font-family="Consolas, monospace" font-size="10">success</text>
+      <text x="225" y="96" text-anchor="middle" fill="#94A3B8" font-family="Consolas, monospace" font-size="10">danger</text>
+      <text x="291" y="96" text-anchor="middle" fill="#94A3B8" font-family="Consolas, monospace" font-size="10">surface</text>
+    </g>
+
+    <!-- Toast & Inputs Preview -->
+    <g transform="translate(384, 62)">
+      <text x="0" y="12" fill="#94A3B8" font-family="Consolas, monospace" font-size="11">components/ui</text>
+      <rect y="24" width="320" height="44" rx="12" fill="#0B1120" stroke="#10B981" stroke-opacity="0.5"/>
+      <circle cx="22" cy="46" r="8" fill="#10B981"/>
+      <text x="40" y="50" fill="#E2E8F0" font-family="Inter, Segoe UI, sans-serif" font-size="12" font-weight="600">ToastBanner: Saved to Redux store</text>
+
+      <rect y="82" width="320" height="46" rx="12" fill="#0B1120" stroke="#6366F1"/>
+      <text x="16" y="109" fill="#94A3B8" font-family="Inter, Segoe UI, sans-serif" font-size="12">AppInput: abdelrahman@3adigital.dev</text>
+      <rect x="260" y="93" width="46" height="24" rx="12" fill="#6366F1"/>
+      <circle cx="294" cy="105" r="9" fill="#FFFFFF"/>
+    </g>
+
+    <!-- Folder Tree -->
+    <g transform="translate(744, 62)">
+      <text x="0" y="12" fill="#94A3B8" font-family="Consolas, monospace" font-size="11">src/ architecture</text>
+      <rect y="24" width="332" height="128" rx="14" fill="#070B14" stroke="#26334D"/>
+      <text x="18" y="48" fill="#22D3EE" font-family="Consolas, monospace" font-size="12">src/</text>
+      <text x="18" y="68" fill="#A5B4FC" font-family="Consolas, monospace" font-size="12">├── store/       # Redux Toolkit slices</text>
+      <text x="18" y="88" fill="#A5B4FC" font-family="Consolas, monospace" font-size="12">├── theme/       # StyleSheet tokens</text>
+      <text x="18" y="108" fill="#A5B4FC" font-family="Consolas, monospace" font-size="12">├── i18n/        # EN + AR RTL engine</text>
+      <text x="18" y="128" fill="#A5B4FC" font-family="Consolas, monospace" font-size="12">└── components/  # 32+ StyleSheet UI</text>
+    </g>
+  </g>
+</svg>

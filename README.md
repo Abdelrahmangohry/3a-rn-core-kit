@@ -1,5 +1,9 @@
 # 3A RN Core — React Native CLI + TypeScript + Redux Toolkit Starter Kit (32+ UI Components)
 
+<p align="center">
+  <img src="./assets/rncore-showcase.svg" alt="3A RN Core — Dark/Light, Arabic RTL/LTR & Pure StyleSheet Design System" width="100%" />
+</p>
+
 > Production-ready open-source foundation by **3A Digital** ([Abdelrahman Abdelhakim](https://www.linkedin.com/in/abdelrahman-abdelhakim-87141852)) — built with **React Native CLI**, **Strict TypeScript**, **Redux Toolkit**, **Pure StyleSheet Design Tokens**, **32+ Reusable UI Components**, and **Arabic RTL / English LTR** support.
 
 ---
